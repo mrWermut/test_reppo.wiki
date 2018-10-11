@@ -26,8 +26,13 @@ CONVERT.EXE
 
  #ПРИМЕРЫ ВЫЗОВА 
  ```
-convert.exe -i 'c:\\input.dat'  -o 'c:\\output\\my_tiff.tif'  
-convert.exe my_imput.tif   
-convert.exe -i 'c:\\input.dat'  -o 'c:\\output\\my_tiff.tif' -d 'space'  
+convert.exe -i 'c:\\input.dat'  -ooutput 'c:\\output\\my_tiff.tif'  
+convert.exe my_input.tif   
+convert.exe -input 'c:\\input.dat'  -o 'c:\\output\\my_tiff.tif' -d 'space'  
  
  ```
+ 
+---
+#ХВАТАЙ@БРОСАЙ  
+Конвертер файлов можно запускать путем перетаскивания файла, который вы хотите конвертировать на .EXE файл непосредственно в GUI ОС. В этом случае работа программы полностью аналогична вызову  
+типа `convert.exe  my_input_data.tiff`  
